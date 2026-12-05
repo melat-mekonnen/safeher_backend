@@ -1,4 +1,13 @@
 import { z } from 'zod';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const envFilePath = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../.env');
+try {
+  process.loadEnvFile(envFilePath);
+} catch {
+  // .env is optional; real environment variables take precedence
+}
 
 const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),

@@ -61,7 +61,17 @@ export const usersService = {
       if (input[inputKey] !== undefined) values[column] = input[inputKey];
     }
     values.updated_at = new Date();
-    await models.UserPreferences.upsert({ user_id: userId, ...values });
+    const existing = await models.UserPreferences.findOne({ where: { user_id: userId } });
+    if (existing) {
+      await existing.update(values);
+    } else {
+      if (!values.language_id) {
+        const fallback = await models.Languages.findOne({ where: { code: 'en', is_active: true } });
+        if (!fallback) throw new NotFoundError('Default language is not configured');
+        values.language_id = fallback.id;
+      }
+      await models.UserPreferences.create({ user_id: userId, ...values });
+    }
     return this.getProfile(userId);
   },
 

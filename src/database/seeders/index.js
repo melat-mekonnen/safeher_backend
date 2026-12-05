@@ -1,1 +1,1 @@
-export const seeders = [];
+export { coreSeeder } from './core.seed.js';

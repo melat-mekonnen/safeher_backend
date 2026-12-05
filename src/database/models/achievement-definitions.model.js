@@ -27,6 +27,7 @@ export function initAchievementDefinitions(sequelize) {
     tableName: 'achievement_definitions',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return AchievementDefinitions;

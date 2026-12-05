@@ -62,6 +62,7 @@ export function initEvents(sequelize) {
     tableName: 'events',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return Events;

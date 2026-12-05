@@ -46,6 +46,7 @@ export function initModerationReviews(sequelize) {
     tableName: 'moderation_reviews',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ModerationReviews;

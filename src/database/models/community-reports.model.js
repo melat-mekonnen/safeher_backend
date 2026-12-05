@@ -52,6 +52,7 @@ export function initCommunityReports(sequelize) {
     tableName: 'community_reports',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return CommunityReports;

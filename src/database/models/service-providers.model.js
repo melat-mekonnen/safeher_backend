@@ -42,6 +42,7 @@ export function initServiceProviders(sequelize) {
     tableName: 'service_providers',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ServiceProviders;

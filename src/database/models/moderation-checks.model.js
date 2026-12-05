@@ -66,6 +66,7 @@ export function initModerationChecks(sequelize) {
     tableName: 'moderation_checks',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ModerationChecks;

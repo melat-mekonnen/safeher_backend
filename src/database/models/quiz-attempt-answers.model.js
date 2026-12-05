@@ -41,6 +41,7 @@ export function initQuizAttemptAnswers(sequelize) {
     tableName: 'quiz_attempt_answers',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["attempt_id","question_id"],"unique":true}],
   });
 
   return QuizAttemptAnswers;

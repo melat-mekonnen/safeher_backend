@@ -37,6 +37,7 @@ export function initCommunityAliases(sequelize) {
     tableName: 'community_aliases',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return CommunityAliases;

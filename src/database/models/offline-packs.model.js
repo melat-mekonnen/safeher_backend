@@ -38,6 +38,7 @@ export function initOfflinePacks(sequelize) {
     tableName: 'offline_packs',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return OfflinePacks;

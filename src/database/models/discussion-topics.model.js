@@ -37,6 +37,7 @@ export function initDiscussionTopics(sequelize) {
     tableName: 'discussion_topics',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return DiscussionTopics;

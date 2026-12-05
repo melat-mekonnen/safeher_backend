@@ -31,6 +31,7 @@ export function initQuizOptionTranslations(sequelize) {
     tableName: 'quiz_option_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["option_id","language_id"],"unique":true}],
   });
 
   return QuizOptionTranslations;

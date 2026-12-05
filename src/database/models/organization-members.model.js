@@ -47,6 +47,7 @@ export function initOrganizationMembers(sequelize) {
     tableName: 'organization_members',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["organization_id","user_id"],"unique":true}],
   });
 
   return OrganizationMembers;

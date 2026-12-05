@@ -57,6 +57,7 @@ export function initPartnershipApplications(sequelize) {
     tableName: 'partnership_applications',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return PartnershipApplications;

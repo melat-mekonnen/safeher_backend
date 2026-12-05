@@ -47,6 +47,7 @@ export function initCommunityPosts(sequelize) {
     tableName: 'community_posts',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return CommunityPosts;

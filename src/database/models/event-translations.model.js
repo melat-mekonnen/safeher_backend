@@ -36,6 +36,7 @@ export function initEventTranslations(sequelize) {
     tableName: 'event_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["event_id","language_id"],"unique":true}],
   });
 
   return EventTranslations;

@@ -41,6 +41,7 @@ export function initAnalyticsEvents(sequelize) {
     tableName: 'analytics_events',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return AnalyticsEvents;

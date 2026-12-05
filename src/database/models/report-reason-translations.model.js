@@ -36,6 +36,7 @@ export function initReportReasonTranslations(sequelize) {
     tableName: 'report_reason_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["reason_id","language_id"],"unique":true}],
   });
 
   return ReportReasonTranslations;

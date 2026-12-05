@@ -42,6 +42,7 @@ export function initServiceContacts(sequelize) {
     tableName: 'service_contacts',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ServiceContacts;

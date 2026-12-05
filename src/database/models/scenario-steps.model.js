@@ -38,6 +38,7 @@ export function initScenarioSteps(sequelize) {
     tableName: 'scenario_steps',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["scenario_id","sequence_no"],"unique":true}],
   });
 
   return ScenarioSteps;

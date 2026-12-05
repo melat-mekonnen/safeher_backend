@@ -2,8 +2,19 @@ import { Router } from 'express';
 import { env } from '../config/env.js';
 import { sequelize, databaseConfig } from '../database/sequelize.js';
 import { testDatabaseConnection } from '../config/database.js';
+import authRoutes from '../modules/auth/auth.routes.js';
+import userRoutes from '../modules/users/users.routes.js';
+import contentRoutes from '../modules/awareness-content/content.routes.js';
+import learningRoutes from '../modules/learning/learning.routes.js';
+import scenarioRoutes from '../modules/scenarios/scenarios.routes.js';
 
 export const routes = Router();
+
+routes.use('/auth', authRoutes);
+routes.use('/users', userRoutes);
+routes.use('/', contentRoutes);
+routes.use('/', learningRoutes);
+routes.use('/', scenarioRoutes);
 
 /**
  * @openapi

@@ -20,6 +20,7 @@ export function initRolePermissions(sequelize) {
     tableName: 'role_permissions',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return RolePermissions;

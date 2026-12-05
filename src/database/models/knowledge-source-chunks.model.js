@@ -31,6 +31,7 @@ export function initKnowledgeSourceChunks(sequelize) {
     tableName: 'knowledge_source_chunks',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["source_id","chunk_no"],"unique":true}],
   });
 
   return KnowledgeSourceChunks;

@@ -69,6 +69,7 @@ export function initHomepageBanners(sequelize) {
     tableName: 'homepage_banners',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return HomepageBanners;

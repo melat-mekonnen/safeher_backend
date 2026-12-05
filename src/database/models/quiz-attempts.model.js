@@ -47,6 +47,7 @@ export function initQuizAttempts(sequelize) {
     tableName: 'quiz_attempts',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return QuizAttempts;

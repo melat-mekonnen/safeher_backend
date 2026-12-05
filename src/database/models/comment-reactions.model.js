@@ -36,6 +36,7 @@ export function initCommentReactions(sequelize) {
     tableName: 'comment_reactions',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["comment_id","user_id"],"unique":true}],
   });
 
   return CommentReactions;

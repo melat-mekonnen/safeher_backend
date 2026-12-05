@@ -36,6 +36,7 @@ export function initScenarioResponses(sequelize) {
     tableName: 'scenario_responses',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["attempt_id","step_id"],"unique":true}],
   });
 
   return ScenarioResponses;

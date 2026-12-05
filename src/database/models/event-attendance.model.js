@@ -37,6 +37,7 @@ export function initEventAttendance(sequelize) {
     tableName: 'event_attendance',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return EventAttendance;

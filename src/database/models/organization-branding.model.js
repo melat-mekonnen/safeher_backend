@@ -53,6 +53,7 @@ export function initOrganizationBranding(sequelize) {
     tableName: 'organization_branding',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return OrganizationBranding;

@@ -41,6 +41,7 @@ export function initDiscussionTopicTranslations(sequelize) {
     tableName: 'discussion_topic_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["topic_id","language_id"],"unique":true}],
   });
 
   return DiscussionTopicTranslations;

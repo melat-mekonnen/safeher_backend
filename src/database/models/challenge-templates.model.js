@@ -60,6 +60,7 @@ export function initChallengeTemplates(sequelize) {
     tableName: 'challenge_templates',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ChallengeTemplates;

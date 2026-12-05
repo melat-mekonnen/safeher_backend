@@ -477,10 +477,12 @@ export function registerAssociations() {
   models.AnalyticsEvents.hasMany(models.AnalyticsEventAttributes, { foreignKey: 'event_id', sourceKey: 'id', as: 'analyticsEventAttributesViaEventId', constraints: false });
   models.AuditLogs.belongsTo(models.Users, { foreignKey: 'actor_id', targetKey: 'id', as: 'actor', constraints: false });
   models.Users.hasMany(models.AuditLogs, { foreignKey: 'actor_id', sourceKey: 'id', as: 'auditLogsViaActorId', constraints: false });
-  // Declared through role_permissions; direct FK associations remain registered above.
-  // Declared through user_saved_lessons; direct FK associations remain registered above.
-  // Declared through sponsorship_events; direct FK associations remain registered above.
-  // Declared through sponsorship_challenges; direct FK associations remain registered above.
+  models.Roles.belongsToMany(models.Permissions, { through: models.RolePermissions, foreignKey: 'role_id', otherKey: 'permission_id', as: 'permissions', constraints: false });
+  models.Permissions.belongsToMany(models.Roles, { through: models.RolePermissions, foreignKey: 'permission_id', otherKey: 'role_id', as: 'roles', constraints: false });
+  models.Users.belongsToMany(models.Roles, { through: models.UserRoles, foreignKey: 'user_id', otherKey: 'role_id', as: 'roles', constraints: false });
+  models.Roles.belongsToMany(models.Users, { through: models.UserRoles, foreignKey: 'role_id', otherKey: 'user_id', as: 'users', constraints: false });
+  models.Users.belongsToMany(models.Lessons, { through: models.UserSavedLessons, foreignKey: 'user_id', otherKey: 'lesson_id', as: 'savedLessons', constraints: false });
+  models.Lessons.belongsToMany(models.Users, { through: models.UserSavedLessons, foreignKey: 'lesson_id', otherKey: 'user_id', as: 'savedByUsers', constraints: false });
 
   return models;
 }

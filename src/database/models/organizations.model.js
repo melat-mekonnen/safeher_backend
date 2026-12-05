@@ -72,6 +72,7 @@ export function initOrganizations(sequelize) {
     tableName: 'organizations',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return Organizations;

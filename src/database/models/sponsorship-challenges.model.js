@@ -20,6 +20,7 @@ export function initSponsorshipChallenges(sequelize) {
     tableName: 'sponsorship_challenges',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return SponsorshipChallenges;

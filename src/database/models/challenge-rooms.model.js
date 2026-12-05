@@ -63,6 +63,7 @@ export function initChallengeRooms(sequelize) {
     tableName: 'challenge_rooms',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ChallengeRooms;

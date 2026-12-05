@@ -41,6 +41,7 @@ export function initAiMessages(sequelize) {
     tableName: 'ai_messages',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return AiMessages;

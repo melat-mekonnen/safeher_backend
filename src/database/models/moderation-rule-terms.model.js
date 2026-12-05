@@ -48,6 +48,7 @@ export function initModerationRuleTerms(sequelize) {
     tableName: 'moderation_rule_terms',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["rule_id","language_id","term_pattern"],"unique":true}],
   });
 
   return ModerationRuleTerms;

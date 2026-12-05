@@ -32,6 +32,7 @@ export function initRevenueCategories(sequelize) {
     tableName: 'revenue_categories',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return RevenueCategories;

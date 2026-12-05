@@ -36,6 +36,7 @@ export function initAchievementTranslations(sequelize) {
     tableName: 'achievement_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["achievement_id","language_id"],"unique":true}],
   });
 
   return AchievementTranslations;

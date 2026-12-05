@@ -31,6 +31,7 @@ export function initAiMessageCitations(sequelize) {
     tableName: 'ai_message_citations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["message_id","knowledge_chunk_id"],"unique":true}],
   });
 
   return AiMessageCitations;

@@ -53,6 +53,7 @@ export function initUploadedFiles(sequelize) {
     tableName: 'uploaded_files',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return UploadedFiles;

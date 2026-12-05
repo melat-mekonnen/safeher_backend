@@ -36,6 +36,7 @@ export function initServiceProviderTranslations(sequelize) {
     tableName: 'service_provider_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["provider_id","language_id"],"unique":true}],
   });
 
   return ServiceProviderTranslations;

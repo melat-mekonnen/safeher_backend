@@ -20,6 +20,7 @@ export function initProgramEvents(sequelize) {
     tableName: 'program_events',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ProgramEvents;

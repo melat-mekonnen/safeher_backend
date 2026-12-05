@@ -58,6 +58,7 @@ export function initOfflineSyncLogs(sequelize) {
     tableName: 'offline_sync_logs',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return OfflineSyncLogs;

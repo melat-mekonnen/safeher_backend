@@ -41,6 +41,7 @@ export function initScoringCriteria(sequelize) {
     tableName: 'scoring_criteria',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["template_id","code"],"unique":true}],
   });
 
   return ScoringCriteria;

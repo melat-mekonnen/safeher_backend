@@ -69,6 +69,7 @@ export function initUsers(sequelize) {
     tableName: 'users',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return Users;

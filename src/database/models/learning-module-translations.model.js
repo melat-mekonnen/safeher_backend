@@ -36,6 +36,7 @@ export function initLearningModuleTranslations(sequelize) {
     tableName: 'learning_module_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["module_id","language_id"],"unique":true}],
   });
 
   return LearningModuleTranslations;

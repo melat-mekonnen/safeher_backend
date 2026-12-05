@@ -36,6 +36,7 @@ export function initUserRoles(sequelize) {
     tableName: 'user_roles',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["user_id","role_id"],"unique":true}],
   });
 
   return UserRoles;

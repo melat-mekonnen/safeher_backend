@@ -34,6 +34,7 @@ export function initContentCategories(sequelize) {
     tableName: 'content_categories',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ContentCategories;

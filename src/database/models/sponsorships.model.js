@@ -67,6 +67,7 @@ export function initSponsorships(sequelize) {
     tableName: 'sponsorships',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return Sponsorships;

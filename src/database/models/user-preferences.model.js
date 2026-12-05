@@ -68,6 +68,7 @@ export function initUserPreferences(sequelize) {
     tableName: 'user_preferences',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return UserPreferences;

@@ -42,6 +42,7 @@ export function initChallengeRoomMembers(sequelize) {
     tableName: 'challenge_room_members',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["room_id","user_id"],"unique":true}],
   });
 
   return ChallengeRoomMembers;

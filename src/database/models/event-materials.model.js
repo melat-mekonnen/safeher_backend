@@ -41,6 +41,7 @@ export function initEventMaterials(sequelize) {
     tableName: 'event_materials',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return EventMaterials;

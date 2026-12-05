@@ -36,6 +36,7 @@ export function initScenarioStepTranslations(sequelize) {
     tableName: 'scenario_step_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["step_id","language_id"],"unique":true}],
   });
 
   return ScenarioStepTranslations;

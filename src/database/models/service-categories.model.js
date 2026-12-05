@@ -22,6 +22,7 @@ export function initServiceCategories(sequelize) {
     tableName: 'service_categories',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ServiceCategories;

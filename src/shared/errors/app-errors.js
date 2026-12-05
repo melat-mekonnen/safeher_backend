@@ -24,3 +24,6 @@ export class ConflictError extends AppError {
 export class DatabaseError extends AppError {
   constructor(message = 'Database operation failed') { super(message, 503, 'DATABASE_ERROR'); }
 }
+export class NotImplementedError extends AppError {
+  constructor(message) { super(message, 501, 'FEATURE_NOT_CONFIGURED'); }
+}

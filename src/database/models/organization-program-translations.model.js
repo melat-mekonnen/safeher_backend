@@ -36,6 +36,7 @@ export function initOrganizationProgramTranslations(sequelize) {
     tableName: 'organization_program_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["program_id","language_id"],"unique":true}],
   });
 
   return OrganizationProgramTranslations;

@@ -63,6 +63,7 @@ export function initModerationRules(sequelize) {
     tableName: 'moderation_rules',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ModerationRules;

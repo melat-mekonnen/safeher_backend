@@ -36,6 +36,7 @@ export function initPostReactions(sequelize) {
     tableName: 'post_reactions',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["post_id","user_id"],"unique":true}],
   });
 
   return PostReactions;

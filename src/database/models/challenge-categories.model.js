@@ -22,6 +22,7 @@ export function initChallengeCategories(sequelize) {
     tableName: 'challenge_categories',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ChallengeCategories;

@@ -41,6 +41,7 @@ export function initSubmissionScores(sequelize) {
     tableName: 'submission_scores',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["submission_id","criterion_id"],"unique":true}],
   });
 
   return SubmissionScores;

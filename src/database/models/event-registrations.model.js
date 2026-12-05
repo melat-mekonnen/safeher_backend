@@ -37,6 +37,7 @@ export function initEventRegistrations(sequelize) {
     tableName: 'event_registrations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["event_id","user_id"],"unique":true}],
   });
 
   return EventRegistrations;

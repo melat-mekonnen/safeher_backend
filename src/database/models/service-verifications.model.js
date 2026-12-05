@@ -41,6 +41,7 @@ export function initServiceVerifications(sequelize) {
     tableName: 'service_verifications',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ServiceVerifications;

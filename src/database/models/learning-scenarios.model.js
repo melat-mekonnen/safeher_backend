@@ -47,6 +47,7 @@ export function initLearningScenarios(sequelize) {
     tableName: 'learning_scenarios',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["lesson_id","scenario_code"],"unique":true}],
   });
 
   return LearningScenarios;

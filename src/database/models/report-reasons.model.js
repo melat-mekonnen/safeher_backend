@@ -28,6 +28,7 @@ export function initReportReasons(sequelize) {
     tableName: 'report_reasons',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ReportReasons;

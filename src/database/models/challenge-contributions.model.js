@@ -46,6 +46,7 @@ export function initChallengeContributions(sequelize) {
     tableName: 'challenge_contributions',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ChallengeContributions;

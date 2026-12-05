@@ -56,6 +56,7 @@ export function initAuditLogs(sequelize) {
     tableName: 'audit_logs',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return AuditLogs;

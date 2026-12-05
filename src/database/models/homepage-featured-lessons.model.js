@@ -48,6 +48,7 @@ export function initHomepageFeaturedLessons(sequelize) {
     tableName: 'homepage_featured_lessons',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return HomepageFeaturedLessons;

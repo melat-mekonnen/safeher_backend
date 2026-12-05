@@ -36,6 +36,7 @@ export function initUserAchievementAwards(sequelize) {
     tableName: 'user_achievement_awards',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["user_id","achievement_id","source_room_id"],"unique":true}],
   });
 
   return UserAchievementAwards;

@@ -36,6 +36,7 @@ export function initChallengeTaskTranslations(sequelize) {
     tableName: 'challenge_task_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["task_id","language_id"],"unique":true}],
   });
 
   return ChallengeTaskTranslations;

@@ -47,6 +47,7 @@ export function initChallengeMatchRequests(sequelize) {
     tableName: 'challenge_match_requests',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ChallengeMatchRequests;

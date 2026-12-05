@@ -28,6 +28,7 @@ export function initDiscussionCategories(sequelize) {
     tableName: 'discussion_categories',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return DiscussionCategories;

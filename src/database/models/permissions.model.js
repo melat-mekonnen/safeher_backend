@@ -27,6 +27,7 @@ export function initPermissions(sequelize) {
     tableName: 'permissions',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return Permissions;

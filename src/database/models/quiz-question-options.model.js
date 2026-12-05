@@ -32,6 +32,7 @@ export function initQuizQuestionOptions(sequelize) {
     tableName: 'quiz_question_options',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["question_id","sequence_no"],"unique":true}],
   });
 
   return QuizQuestionOptions;

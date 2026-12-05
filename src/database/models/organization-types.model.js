@@ -27,6 +27,7 @@ export function initOrganizationTypes(sequelize) {
     tableName: 'organization_types',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return OrganizationTypes;

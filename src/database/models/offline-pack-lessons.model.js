@@ -25,6 +25,7 @@ export function initOfflinePackLessons(sequelize) {
     tableName: 'offline_pack_lessons',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return OfflinePackLessons;

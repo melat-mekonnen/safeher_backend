@@ -42,6 +42,7 @@ export function initChallengeTasks(sequelize) {
     tableName: 'challenge_tasks',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["template_id","sequence_no"],"unique":true}],
   });
 
   return ChallengeTasks;

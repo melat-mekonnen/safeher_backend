@@ -51,6 +51,7 @@ export function initNotifications(sequelize) {
     tableName: 'notifications',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return Notifications;

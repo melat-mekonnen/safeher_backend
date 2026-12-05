@@ -27,6 +27,7 @@ export function initOrganizationRoles(sequelize) {
     tableName: 'organization_roles',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return OrganizationRoles;

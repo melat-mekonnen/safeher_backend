@@ -43,6 +43,7 @@ export function initSubscriptionPlans(sequelize) {
     tableName: 'subscription_plans',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return SubscriptionPlans;

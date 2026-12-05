@@ -52,6 +52,7 @@ export function initCommunityComments(sequelize) {
     tableName: 'community_comments',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return CommunityComments;

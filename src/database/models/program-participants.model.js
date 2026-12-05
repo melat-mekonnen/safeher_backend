@@ -43,6 +43,7 @@ export function initProgramParticipants(sequelize) {
     tableName: 'program_participants',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["program_id","user_id"],"unique":true}],
   });
 
   return ProgramParticipants;

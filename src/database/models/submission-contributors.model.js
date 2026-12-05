@@ -20,6 +20,7 @@ export function initSubmissionContributors(sequelize) {
     tableName: 'submission_contributors',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return SubmissionContributors;

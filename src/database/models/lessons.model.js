@@ -47,6 +47,7 @@ export function initLessons(sequelize) {
     tableName: 'lessons',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["module_id","sequence_no"],"unique":true}],
   });
 
   return Lessons;

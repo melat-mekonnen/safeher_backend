@@ -53,6 +53,7 @@ export function initLessonProgress(sequelize) {
     tableName: 'lesson_progress',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["user_id","lesson_id"],"unique":true}],
   });
 
   return LessonProgress;

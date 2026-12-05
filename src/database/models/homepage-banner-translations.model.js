@@ -46,6 +46,7 @@ export function initHomepageBannerTranslations(sequelize) {
     tableName: 'homepage_banner_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["banner_id","language_id"],"unique":true}],
   });
 
   return HomepageBannerTranslations;

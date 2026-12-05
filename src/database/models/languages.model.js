@@ -38,6 +38,7 @@ export function initLanguages(sequelize) {
     tableName: 'languages',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return Languages;

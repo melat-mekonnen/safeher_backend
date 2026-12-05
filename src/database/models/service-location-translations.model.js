@@ -36,6 +36,7 @@ export function initServiceLocationTranslations(sequelize) {
     tableName: 'service_location_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["location_id","language_id"],"unique":true}],
   });
 
   return ServiceLocationTranslations;

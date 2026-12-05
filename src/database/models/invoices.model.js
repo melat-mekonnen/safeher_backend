@@ -53,6 +53,7 @@ export function initInvoices(sequelize) {
     tableName: 'invoices',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return Invoices;

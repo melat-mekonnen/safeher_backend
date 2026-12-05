@@ -57,6 +57,7 @@ export function initPayments(sequelize) {
     tableName: 'payments',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["provider_transaction_id"],"unique":true}],
   });
 
   return Payments;

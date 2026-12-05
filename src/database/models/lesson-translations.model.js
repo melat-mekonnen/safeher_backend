@@ -46,6 +46,7 @@ export function initLessonTranslations(sequelize) {
     tableName: 'lesson_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["lesson_id","language_id"],"unique":true}],
   });
 
   return LessonTranslations;

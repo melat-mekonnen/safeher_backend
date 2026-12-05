@@ -41,6 +41,7 @@ export function initModerationRuleTranslations(sequelize) {
     tableName: 'moderation_rule_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["rule_id","language_id"],"unique":true}],
   });
 
   return ModerationRuleTranslations;

@@ -36,6 +36,7 @@ export function initContentCategoryTranslations(sequelize) {
     tableName: 'content_category_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["category_id","language_id"],"unique":true}],
   });
 
   return ContentCategoryTranslations;

@@ -36,6 +36,7 @@ export function initEventFacilitators(sequelize) {
     tableName: 'event_facilitators',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return EventFacilitators;

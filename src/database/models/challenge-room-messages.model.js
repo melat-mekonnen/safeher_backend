@@ -42,6 +42,7 @@ export function initChallengeRoomMessages(sequelize) {
     tableName: 'challenge_room_messages',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ChallengeRoomMessages;

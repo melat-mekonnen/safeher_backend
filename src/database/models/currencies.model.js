@@ -32,6 +32,7 @@ export function initCurrencies(sequelize) {
     tableName: 'currencies',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return Currencies;

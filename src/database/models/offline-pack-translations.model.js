@@ -36,6 +36,7 @@ export function initOfflinePackTranslations(sequelize) {
     tableName: 'offline_pack_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["pack_id","language_id"],"unique":true}],
   });
 
   return OfflinePackTranslations;

@@ -52,6 +52,7 @@ export function initUserOfflinePackDownloads(sequelize) {
     tableName: 'user_offline_pack_downloads',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["user_id","pack_id"],"unique":true}],
   });
 
   return UserOfflinePackDownloads;

@@ -46,6 +46,7 @@ export function initOrganizationImpactReports(sequelize) {
     tableName: 'organization_impact_reports',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return OrganizationImpactReports;

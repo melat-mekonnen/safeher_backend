@@ -47,6 +47,7 @@ export function initScenarioAttempts(sequelize) {
     tableName: 'scenario_attempts',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ScenarioAttempts;

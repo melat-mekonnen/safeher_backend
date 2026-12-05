@@ -25,6 +25,7 @@ export function initUserSavedLessons(sequelize) {
     tableName: 'user_saved_lessons',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return UserSavedLessons;

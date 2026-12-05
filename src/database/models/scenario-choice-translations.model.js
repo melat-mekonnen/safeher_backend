@@ -36,6 +36,7 @@ export function initScenarioChoiceTranslations(sequelize) {
     tableName: 'scenario_choice_translations',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["choice_id","language_id"],"unique":true}],
   });
 
   return ScenarioChoiceTranslations;

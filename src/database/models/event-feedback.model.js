@@ -37,6 +37,7 @@ export function initEventFeedback(sequelize) {
     tableName: 'event_feedback',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return EventFeedback;

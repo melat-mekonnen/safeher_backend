@@ -46,6 +46,7 @@ export function initPlanPrices(sequelize) {
     tableName: 'plan_prices',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["plan_id","currency_id","billing_period","effective_from"],"unique":true}],
   });
 
   return PlanPrices;

@@ -66,6 +66,7 @@ export function initServiceLocations(sequelize) {
     tableName: 'service_locations',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return ServiceLocations;

@@ -31,6 +31,7 @@ export function initTeamAchievementAwards(sequelize) {
     tableName: 'team_achievement_awards',
     underscored: true,
     timestamps: false,
+    indexes: [{"fields":["room_id","achievement_id"],"unique":true}],
   });
 
   return TeamAchievementAwards;

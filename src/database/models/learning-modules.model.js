@@ -53,6 +53,7 @@ export function initLearningModules(sequelize) {
     tableName: 'learning_modules',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return LearningModules;

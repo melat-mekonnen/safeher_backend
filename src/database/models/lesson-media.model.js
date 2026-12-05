@@ -62,6 +62,7 @@ export function initLessonMedia(sequelize) {
     tableName: 'lesson_media',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return LessonMedia;

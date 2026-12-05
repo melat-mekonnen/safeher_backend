@@ -67,6 +67,7 @@ export function initKnowledgeSources(sequelize) {
     tableName: 'knowledge_sources',
     underscored: true,
     timestamps: false,
+    indexes: [],
   });
 
   return KnowledgeSources;

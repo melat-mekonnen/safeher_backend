@@ -3,7 +3,7 @@ import { ValidationError } from '../shared/errors/app-errors.js';
 export function validateRequest(schema) {
   return (request, _response, next) => {
     const parsed = schema.safeParse({
-      body: request.body,
+      body: request.body ?? {},
       params: request.params,
       query: request.query,
     });
